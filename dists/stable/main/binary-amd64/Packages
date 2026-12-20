@@ -15,6 +15,23 @@ SHA512: 32da173c4ecc7f38fb5340510d10c27cdf3149c66af6cb2d5534535c336b5644c10f4249
 Homepage: https://github.com/mio-kobo/mio
 Description: Mio programming language (core)
 
+Package: mio-core
+Architecture: amd64
+Version: 2.2.0
+Priority: optional
+Section: devel
+Maintainer: Mio Kobo <maintainers@mio-lang.org>
+Conflicts: mio
+Replaces: mio
+Filename: pool/main/m/mio/mio-core_2.2.0_amd64.deb
+Size: 819304
+MD5sum: eb87677f063194fc75f577aaf7002130
+SHA1: bc9dce5c40f75ce1746d8f1bac32d88437d5c77f
+SHA256: ee254c3a73aab5c9399be2e02bcba1b009afccc4f51760db71277681b96c686f
+SHA512: 6133b231e063ca0b82bff3245f3100f35297c7cce126bc7e42c59fc7c9486b0750d6baa4985f24a2b6625b4c18de6446dcf39114490a4aadd3e64b15b60fe091
+Homepage: https://github.com/mio-kobo/mio
+Description: Mio programming language (core)
+
 Package: mio
 Architecture: amd64
 Version: 2.1.2
@@ -29,6 +46,23 @@ MD5sum: 7a6ddd513ae137a6d3f9fec6ff9f1f5c
 SHA1: 75372be1edd133ea08d46919a23d7474bc07fed8
 SHA256: 57eeb63b347b084442580d854594c401230e40b2cbe5dea3b1a0f3fad1ee1abb
 SHA512: c33dbc0dde0405a92567c7887409c88a0e90ca320da08086939e681a1afaedf10908670481308c2c4b4d1367881136ea4dc45d3636833f9399aa5b73f76ece8e
+Homepage: https://github.com/mio-kobo/mio
+Description: Mio programming language (full)
+
+Package: mio
+Architecture: amd64
+Version: 2.2.0
+Priority: optional
+Section: devel
+Maintainer: Mio Kobo <maintainers@mio-lang.org>
+Conflicts: mio-core
+Replaces: mio-core
+Filename: pool/main/m/mio/mio_2.2.0_amd64.deb
+Size: 946706
+MD5sum: 47a07874c4be74bf9a87096f0d94bbad
+SHA1: e1c409b7704758331c91626f399234214e446349
+SHA256: e6d009376ddce7b70c8485ad6cd03192405bc2495f65e928e3bab8f9916d85a4
+SHA512: 1d150e4daba5b66472535b82889a98ad22890eabf6934f4869f3b56f5df41666325aee2df7cd180a633c197542a66644e6a1349e6c059dca6c6921daac177622
 Homepage: https://github.com/mio-kobo/mio
 Description: Mio programming language (full)
 
